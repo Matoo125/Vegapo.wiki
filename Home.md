@@ -2,14 +2,11 @@ Vítajte vo Vegapo wiki. Nachádza sa tu (bude sa tu nachádzať) detailná tech
 
 Vegapo je PHP aplikácia s MySQL databázov. Jej základ tvorí v zadnej časti [M4 MVC Framework](https://github.com/Matoo125/m4mvc) a v prednej [Bootstrap 4 Framework](https://getbootstrap.com/).
 
-index.php funguje ako [Front Controller](https://en.wikipedia.org/wiki/Front_controller)
+## Predstavenie súborov v root zložke
 
-.htaccess presmeruje všetky parametre po `/` do `index.php?url=`, teda sú prístupné, ako `$_GET['url']`
-
-.htaccessWithHttps ešte navyše presmeruje všetky requesty na https (použité v produkčnom prostredí)
-
-composer.json sa stará o PHP knižnice a autoloading (vrátane Vegapo tried cez [psr-4](http://www.php-fig.org/psr/psr-4/))
-
-bower.json sťahuje CSS a JavaScript knižnice
-
-changelog.md ukazuje čo je nové (aj keď už používame issues)
++ index.php funguje ako [Front Controller](https://en.wikipedia.org/wiki/Front_controller)
++ .htaccess presmeruje všetky parametre po `/` do `index.php?url=`, teda sú prístupné, ako `$_GET['url']`
++ .htaccessWithHttps ešte navyše presmeruje všetky requesty na https (použité v produkčnom prostredí)
++ composer.json sa stará o PHP knižnice a autoloading (vrátane Vegapo tried cez [psr-4](http://www.php-fig.org/psr/psr-4/))
++ bower.json sťahuje CSS a JavaScript knižnice
++ changelog.md ukazuje čo je nové (aj keď už používame issues)
