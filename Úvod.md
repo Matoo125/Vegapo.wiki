@@ -4,7 +4,7 @@ Vegapo je PHP aplikácia s MySQL databázov. Jej základ tvorí v zadnej časti 
 
 ## Predstavenie súborov v root zložke
 
-+ `index.php` funguje ako [Front Controller](https://en.wikipedia.org/wiki/Front_controller)
++ `index.php` funguje ako [Front Controller](https://en.wikipedia.org/wiki/Front_controller), obsahuje nastavenie frameworku.
 + `.htaccess` presmeruje všetky parametre po `/` do `index.php?url=`, teda sú prístupné, ako `$_GET['url']`
 + `.htaccessWithHttps` ešte navyše presmeruje všetky requesty na https (použité v produkčnom prostredí)
 + `composer.json` sa stará o PHP knižnice a autoloading (vrátane Vegapo tried cez [psr-4](http://www.php-fig.org/psr/psr-4/))
