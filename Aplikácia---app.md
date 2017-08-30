@@ -9,7 +9,7 @@ Takmer všetky súbory sú triedy načítavané pomocou composer autoloraderu (p
 ## Predstavenie zložiek
 
 - `cache` sklad pre twig cache súbory, obsah treba vymazat po zmenach v kóde
-- `controllers` obsahuje zložky pre _admin_, _api_ a  _web _ časti. Viac o kontroleroch tu.
+- `controllers` obsahuje zložky pre _admin_, _api_ a  _web_ časti. Viac o kontroleroch tu.
 - `core` Jadro aplikácie, niektoré triedy rozširujú triedy z frameworku. Viac tu.
 - `helper` Pomocné triedy.
 - `model` Model súbory.
