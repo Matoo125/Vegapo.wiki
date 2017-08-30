@@ -1,0 +1,1 @@
+Vítajte vo Vegapo wiki. Nachádza sa tu (bude sa tu nachádzať) detailná technická dokumentácia aplikácie. Pre stručné predstavenie aplikácie a návod inštalácie, prosím pozrite si [README](https://github.com/Matoo125/Vegapo/blob/master/README.md)
